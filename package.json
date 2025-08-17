@@ -1,0 +1,22 @@
+{
+  "name": "perp_docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "astro": "^5.13.2",
+    "prettier": "^3.3.3",
+    "prettier-plugin-astro": "^0.14.0",
+    "@astrojs/starlight": "^0.35.2"
+  },
+  "dependencies": {
+
+  }
+}
